@@ -10,6 +10,10 @@ description: >-
 
 # ig-profile
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 Almost everybody optimises the wrong thing here. The profile is not a
 storefront people browse. It is a **decision screen**, arrived at from one
 reel, and it gets about three seconds to answer one question: is there more of

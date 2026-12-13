@@ -10,6 +10,10 @@ description: >-
 
 # ig-audit
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 The only honest source of what works for an account is that account. Every
 rule in every Instagram guide, including the ones in this pack, is a prior.
 The user's own last 30 posts are the evidence.
@@ -24,7 +28,7 @@ Ask for whichever the user has:
   screenshot is worth more than the rest combined.
 - Or just the posts and their view counts, which is enough for a first pass.
 
-Also read `~/.claude/instagram/log.md` if it exists, since it records which
+Also read `~/workspace/instagram/log.md` if it exists, since it records which
 hook formula each post used.
 
 ## What to actually measure

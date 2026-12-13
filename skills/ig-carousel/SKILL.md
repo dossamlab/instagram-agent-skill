@@ -9,6 +9,10 @@ description: >-
 
 # ig-carousel
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 Carousels are the highest-dwell format on the grid, because a swipe is an
 interaction and a scroll is not. They also get a second chance: Instagram can
 show a carousel again starting from a later slide to someone who did not engage

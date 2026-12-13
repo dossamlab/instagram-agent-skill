@@ -1,3 +1,13 @@
+> **한국어·메타 뮤즈(Meta Muse)용 포크입니다.** 원작은 Jake Schincariol의
+> [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
+> (MIT)입니다. 이 포크는 `templates/voice.md`를 한국어판으로 다시 쓰고, 파일을 두는
+> 곳을 `~/workspace/instagram/`으로 바꾸고, 모든 스킬이 `voice.md`를 먼저 읽게
+> 했습니다. 뮤즈에서 설치하고 쓰는 법은 [MUSE.md](MUSE.md)에 있습니다. 아래는 원작
+> README 그대로이며, 설치 안내와 `~/.claude/` 경로는 원작(Claude Code) 기준입니다.
+>
+> A Korean-language fork for Meta Muse. See [MUSE.md](MUSE.md) for what changed.
+> The original README follows unchanged.
+
 # The Instagram agent skill
 
 Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no

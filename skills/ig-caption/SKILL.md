@@ -10,6 +10,10 @@ description: >-
 
 # ig-caption
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 One tool lives in this folder and it runs:
 
 ```bash

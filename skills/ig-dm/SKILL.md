@@ -10,6 +10,10 @@ description: >-
 
 # ig-dm
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 Instagram DMs are the only place on the platform where money actually changes
 hands, and they are also where most accounts burn the goodwill their content
 earned. The difference is entirely about who moved first.

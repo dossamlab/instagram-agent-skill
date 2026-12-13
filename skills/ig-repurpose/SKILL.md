@@ -10,6 +10,10 @@ description: >-
 
 # ig-repurpose
 
+Before you write anything, read `~/workspace/instagram/voice.md` if it exists.
+Write in the language and the voice it sets. Where its rules differ from the
+English defaults in this file, the voice file wins.
+
 One good long asset contains four to six posts. Most people extract one and
 throw the rest away.
 
